@@ -1,4 +1,4 @@
-Version: 4.0.3b. Author of this version: <a href="https://github.com/AndreyKaiu/advanced-browser-mod-kaiu-2026">https://github.com/AndreyKaiu/advanced-browser-mod-kaiu-2026</a><br>
+Version: 4.0.4b. Author of this version: <a href="https://github.com/AndreyKaiu/advanced-browser-mod-kaiu-2026">https://github.com/AndreyKaiu/advanced-browser-mod-kaiu-2026</a><br>
 Author of the original addon: <a href="https://github.com/AnKing-VIP">https://github.com/AnKing-VIP</a>
 <details>
 <summary><b> =EN= Notes. Click to expand</b></summary>
@@ -9,6 +9,8 @@ The configuration options are:<br>
 - <b>"Column alignment"</b>: Either:<br>
 &nbsp&nbsp&nbsp- <i><b>"Start"</b></i>: text in column is left aligned (or right aligned for right-to-left scripts)<br>
 &nbsp&nbsp&nbsp- <i><b>"Center"</b></i>: text in column is center aligned<br>
+<br>
+- <b>"Do not display deck:current upon initial opening"</b>: Boolean (i.e. "true" or "false"). Enable this if the label "deck:current" interferes with another add-on you are using.<br>
 <br>
 - <b>"Hide custom row highlighting"</b>: Boolean (i.e. "true" or "false"). Removes any row highlighting within the table that was applied by this add-on.<br>
 <br>
@@ -38,6 +40,8 @@ The configuration options are:<br>
 &nbsp&nbsp&nbsp- <i><b>"Start"</b></i>: текст в столбце выравнивается по левому краю (или по правому — для письма справа налево)<br>
 &nbsp&nbsp&nbsp- <i><b>"Center"</b></i>: текст в столбце выравнивается по центру<br>
 <br>
+- <b>"Do not display deck:current upon initial opening"</b>: Логическое значение ("true" или "false"). Включите если вам такая надпись "deck:current" мешает для какого-то другого аддона.<br>
+<br>
 - <b>"Hide custom row highlighting"</b>: Логическое значение ("true" или "false"). Убирает подсветку в таблице устанавливаемую этим аддоном.<br>
 <br>
 - <b>"Hide the button for which the value is set to one"</b>: Строка. Если необходимо скрыть все кнопки над таблицей, то установите "1". Если необходимо скрыть конкретную кнопку, то просто установите символ 1 в нужной позиции кнопки считая слева. Допустим "001000000" — скроет только 3 кнопку и будут показаны только 8 стандартных кнопок.<br>
@@ -65,6 +69,8 @@ The configuration options are:<br>
 - <b>"Column alignment"</b>: أحد الخيارين التاليين:<br>
 &nbsp&nbsp&nbsp- <i><b>"Start"</b></i>: تتم محاذاة النص في العمود إلى اليسار (أو إلى اليمين في اللغات التي تُكتب من اليمين إلى اليسار).<br>
 &nbsp&nbsp&nbsp- <i><b>"Center"</b></i>: تتم محاذاة النص في العمود إلى الوسط.<br>
+<br>
+- <b>"Do not display deck:current upon initial opening"</b>: قيمة منطقية (أي "true" أو "false"). فعّل هذا الخيار إذا كانت العبارة "deck:current" تتداخل مع عمل إضافة أخرى أو تسبب لك إزعاجًا.<br>
 <br>
 - <b>"Hide custom row highlighting"</b>: قيمة منطقية (أي "true" أو "false"). تزيل أي تمييز للصفوف داخل الجدول تم تطبيقه بواسطة هذه الإضافة.<br>
 <br>
@@ -94,6 +100,8 @@ Las opciones de configuración son:<br>
 &nbsp&nbsp&nbsp- <i><b>"Start"</b></i>: el texto de la columna se alinea a la izquierda (o a la derecha en los idiomas que se escriben de derecha a izquierda).<br>
 &nbsp&nbsp&nbsp- <i><b>"Center"</b></i>: el texto de la columna se alinea en el centro.<br>
 <br>
+- <b>"Do not display deck:current upon initial opening"</b>: Valor booleano (es decir, "true" o "false"). Activa esta opción si el texto "deck:current" te molesta o interfiere con otro complemento.<br>
+<br>
 - <b>"Hide custom row highlighting"</b>: Valor booleano (es decir, "true" o "false"). Elimina cualquier resaltado de filas dentro de la tabla aplicado por este complemento.<br>
 <br>
 - <b>"Hide the button for which the value is set to one"</b>: Cadena de texto. Para ocultar todos los botones situados encima de la tabla, establece el valor en "1". Para ocultar botones específicos, coloca un "1" en la posición correspondiente (contando desde la izquierda). Por ejemplo, "001000000" ocultará el tercer botón, mientras que los otros ocho botones estándar permanecerán visibles.<br>
@@ -121,6 +129,8 @@ Les options de configuration sont les suivantes :<br>
 - <b>"Column alignment"</b> : L'une des options suivantes :<br>
 &nbsp&nbsp&nbsp- <i><b>"Start"</b></i> : le texte de la colonne est aligné à gauche (ou à droite pour les langues écrites de droite à gauche).<br>
 &nbsp&nbsp&nbsp- <i><b>"Center"</b></i> : le texte de la colonne est centré.<br>
+<br>
+- <b>"Do not display deck:current upon initial opening"</b> : Valeur booléenne (c'est-à-dire "true" ou "false"). Activez cette option si le texte "deck:current" vous gêne ou interfère avec une autre extension.<br>
 <br>
 - <b>"Hide custom row highlighting"</b> : Valeur booléenne (c'est-à-dire "true" ou "false"). Supprime toute mise en surbrillance des lignes du tableau appliquée par cette extension.<br>
 <br>
@@ -150,6 +160,8 @@ Le opzioni di configurazione sono le seguenti:<br>
 &nbsp&nbsp&nbsp- <i><b>"Start"</b></i>: il testo nella colonna è allineato a sinistra (o a destra per le lingue scritte da destra a sinistra).<br>
 &nbsp&nbsp&nbsp- <i><b>"Center"</b></i>: il testo nella colonna è centrato.<br>
 <br>
+- <b>"Do not display deck:current upon initial opening"</b>: Valore booleano (ovvero "true" o "false"). Attiva questa opzione se la dicitura "deck:current" ti dà fastidio o interferisce con un altro componente aggiuntivo.<br>
+<br>
 - <b>"Hide custom row highlighting"</b>: Valore booleano (ovvero "true" o "false"). Rimuove qualsiasi evidenziazione delle righe della tabella applicata da questo componente aggiuntivo.<br>
 <br>
 - <b>"Hide the button for which the value is set to one"</b>: Stringa di testo. Per nascondere tutti i pulsanti sopra la tabella, imposta il valore su "1". Per nascondere pulsanti specifici, inserisci un "1" nella posizione corrispondente (contando da sinistra). Ad esempio, "001000000" nasconderà il terzo pulsante, mentre gli altri otto pulsanti standard rimarranno visibili.<br>
@@ -177,6 +189,8 @@ Le opzioni di configurazione sono le seguenti:<br>
 - <b>"Column alignment"</b>: 다음 중 하나를 선택합니다.<br>
 &nbsp&nbsp&nbsp- <i><b>"Start"</b></i>: 열의 텍스트를 왼쪽에 정렬합니다(오른쪽에서 왼쪽으로 쓰는 언어에서는 오른쪽 정렬).<br>
 &nbsp&nbsp&nbsp- <i><b>"Center"</b></i>: 열의 텍스트를 가운데에 정렬합니다.<br>
+<br>
+- <b>"Do not display deck:current upon initial opening"</b>: 불리언 값(즉, "true" 또는 "false")입니다. "deck:current"라는 문구가 다른 애드온의 작동을 방해하거나 불편하게 느껴진다면 이 옵션을 활성화하세요.<br>
 <br>
 - <b>"Hide custom row highlighting"</b>: 불리언 값(즉, "true" 또는 "false")입니다. 이 애드온이 테이블에 적용한 모든 행 강조 표시를 제거합니다.<br>
 <br>
@@ -206,6 +220,8 @@ Le opzioni di configurazione sono le seguenti:<br>
 &nbsp&nbsp&nbsp- <i><b>"Start"</b></i>: कॉलम में टेक्स्ट बाईं ओर संरेखित होता है (या दाईं ओर, यदि भाषा दाएँ से बाएँ लिखी जाती है)।<br>
 &nbsp&nbsp&nbsp- <i><b>"Center"</b></i>: कॉलम में टेक्स्ट बीच में संरेखित होता है।<br>
 <br>
+- <b>"Do not display deck:current upon initial opening"</b>: बूलियन मान (अर्थात "true" या "false")। यदि "deck:current" टेक्स्ट आपको परेशान करता है या किसी अन्य ऐड-ऑन के काम में बाधा डालता है, तो इस विकल्प को सक्षम करें।<br>
+<br>
 - <b>"Hide custom row highlighting"</b>: बूलियन मान (अर्थात "true" या "false")। यह तालिका में इस ऐड-ऑन द्वारा लागू की गई पंक्तियों की सभी हाइलाइटिंग हटा देता है।<br>
 <br>
 - <b>"Hide the button for which the value is set to one"</b>: टेक्स्ट स्ट्रिंग। तालिका के ऊपर मौजूद सभी बटन छिपाने के लिए इसका मान "1" रखें। केवल कुछ विशेष बटन छिपाने के लिए, बाएँ से गिनते हुए संबंधित स्थान पर "1" रखें। उदाहरण के लिए, "001000000" तीसरे बटन को छिपा देगा, जबकि बाकी आठ मानक बटन दिखाई देते रहेंगे।<br>
@@ -233,6 +249,8 @@ Die Konfigurationsoptionen sind:<br>
 - <b>"Column alignment"</b>: Eine der folgenden Optionen:<br>
 &nbsp&nbsp&nbsp- <i><b>"Start"</b></i>: Der Text in der Spalte wird linksbündig ausgerichtet (bei Sprachen mit Schreibrichtung von rechts nach links rechtsbündig).<br>
 &nbsp&nbsp&nbsp- <i><b>"Center"</b></i>: Der Text in der Spalte wird zentriert ausgerichtet.<br>
+<br>
+- <b>"Do not display deck:current upon initial opening"</b>: Boolescher Wert (also "true" oder "false"). Aktiviere diese Option, wenn dich der Text "deck:current" stört oder mit einem anderen Add-on interferiert.<br>
 <br>
 - <b>"Hide custom row highlighting"</b>: Boolescher Wert (also "true" oder "false"). Entfernt alle Zeilenhervorhebungen innerhalb der Tabelle, die von diesem Add-on angewendet wurden.<br>
 <br>
@@ -262,6 +280,8 @@ Die Konfigurationsoptionen sind:<br>
 &nbsp&nbsp&nbsp- <i><b>"Start"</b></i>: 列内のテキストを左揃えにします（右から左に書く言語では右揃えになります）。<br>
 &nbsp&nbsp&nbsp- <i><b>"Center"</b></i>: 列内のテキストを中央揃えにします。<br>
 <br>
+- <b>"Do not display deck:current upon initial opening"</b>: 真偽値（"true" または "false"）。「deck:current」という表示が邪魔になる場合や、他のアドオンと干渉する場合は、このオプションを有効にしてください。<br>
+<br>
 - <b>"Hide custom row highlighting"</b>: 真偽値（"true" または "false"）。このアドオンによってテーブル内の行に適用された強調表示をすべて解除します。<br>
 <br>
 - <b>"Hide the button for which the value is set to one"</b>: 文字列。テーブル上部のすべてのボタンを非表示にするには、値を "1" に設定します。特定のボタンだけを非表示にするには、左から数えた対応する位置に "1" を指定します。たとえば、"001000000" と設定すると3番目のボタンだけが非表示になり、残りの8個の標準ボタンは表示されたままになります。<br>
@@ -290,6 +310,8 @@ Die Konfigurationsoptionen sind:<br>
 &nbsp&nbsp&nbsp- <i><b>"Start"</b></i>：列中的文本左对齐（对于从右向左书写的语言，则右对齐）。<br>
 &nbsp&nbsp&nbsp- <i><b>"Center"</b></i>：列中的文本居中对齐。<br>
 <br>
+- <b>"Do not display deck:current upon initial opening"</b>：布尔值（即 "true" 或 "false"）。如果 "deck:current" 这段文字让您感到不便，或与其他插件发生冲突，请启用此选项。<br>
+<br>
 - <b>"Hide custom row highlighting"</b>：布尔值（即 "true" 或 "false"）。移除此插件在表格中应用的所有行高亮效果。<br>
 <br>
 - <b>"Hide the button for which the value is set to one"</b>：字符串。若要隐藏表格上方的所有按钮，请将此值设为 "1"。若只隐藏指定按钮，请在对应的位置（从左向右计数）输入 "1"。例如，"001000000" 会隐藏第三个按钮，同时保留其余八个标准按钮。<br>
@@ -317,6 +339,8 @@ As opções de configuração são:<br>
 - <b>"Column alignment"</b>: Uma das seguintes opções:<br>
 &nbsp&nbsp&nbsp- <i><b>"Start"</b></i>: o texto da coluna fica alinhado à esquerda (ou à direita para idiomas escritos da direita para a esquerda).<br>
 &nbsp&nbsp&nbsp- <i><b>"Center"</b></i>: o texto da coluna fica centralizado.<br>
+<br>
+- <b>"Do not display deck:current upon initial opening"</b>: Valor booleano (ou seja, "true" ou "false"). Ative esta opção se o texto "deck:current" incomodar você ou interferir no funcionamento de outro complemento.<br>
 <br>
 - <b>"Hide custom row highlighting"</b>: Valor booleano (ou seja, "true" ou "false"). Remove qualquer destaque de linhas da tabela aplicado por este complemento.<br>
 <br>

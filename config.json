@@ -7,5 +7,6 @@
     "Table content": "No interaction",
     "Hide the button for which the value is set to one": "000000000",
     "Hide the query string used to generate the table": false,
-    "Hide custom row highlighting": false
+    "Hide custom row highlighting": false,
+    "Do not display deck:current upon initial opening": false
 }

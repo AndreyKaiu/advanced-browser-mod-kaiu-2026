@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-# Version: 4.0.3b
+# Version: 4.0.4b
 # See github page to report issues or to contribute:
 # https://github.com/AndreyKaiu/advanced-browser-mod-kaiu-2026
 #

@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-# Version: 4.0.3b
+# Version: 4.0.4b
 # See github page to report issues or to contribute:
 # https://github.com/AndreyKaiu/advanced-browser-mod-kaiu-2026
 #
@@ -19,6 +19,7 @@ from .localization.lang import set_lang
 from aqt.utils import (showText, showInfo, tooltip) 
 from .config import getCardInfoDialogAlwaysOnTop
 from .config import getShowNoteCounts
+from .config import getDoNotDisplayDeckCurrent
 
 from .localization.lang import q
 
@@ -493,8 +494,12 @@ def patched_search(self, txt: str) -> None:
     if not hasattr(self.browser, '_all_history_n'):
         self.browser._all_history_n = -1        
 
-    if txt == "deck:current" and self.browser._line_edit().text() == "":
-        self.browser._line_edit().setText("deck:current")    
+    if getDoNotDisplayDeckCurrent():
+        if txt == "deck:current" and self.browser._line_edit().text() == "":
+            self.browser._line_edit().setText("")
+    else:
+        if txt == "deck:current" and self.browser._line_edit().text() == "":
+            self.browser._line_edit().setText("deck:current")
     
     if hasattr(self.browser, '_go_back_or_go_forward') and self.browser._go_back_or_go_forward == True:
         pass # don't remember anything when moving

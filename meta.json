@@ -1,10 +1,10 @@
 {
     "name": "Advanced Browser - mod kaiu 2026",
-    "mod": 1793543364,
+    "mod": 1795695084,
     "min_point_version": 250700,
-    "max_point_version": 260903,
+    "max_point_version": 260940,
     "branch_index": 0,
-    "disabled": false,    
+    "disabled": false,
     "conflicts": [],
-    "update_enabled": true    
+    "update_enabled": true
 }
