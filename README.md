@@ -129,6 +129,12 @@ The add-on now supports 12 languages.
 <img width="1063" height="578" alt="image" src="https://github.com/user-attachments/assets/cde9bab1-9cbf-429b-9ec0-cdefcd9b6275" />
 
 
+**Added since version 4.0.4b, date: 2026-11-26**
+
+Added one option ("Do not display deck:current upon initial opening") that restores the default behavior—specifically, it prevents the display of notes or cards from the current deck when first opening the application. Enable this if the label "deck:current" interferes with another add-on you are using.
+
+
+
 #### HELP AND SUPPORT
 
 **Please do not use reviews for bug reports or support requests.**<br>
@@ -137,6 +143,8 @@ I don't get notified of your reviews, and properly troubleshooting an issue thro
 
 
 #### VERSIONS
+- 4.0.4b, date: 2026-11-26. Added one option ("Do not display deck:current upon initial opening") that restores the default behavior—specifically, it prevents the display of notes or cards from the current deck when first opening the application. 
+  
 - 4.0.3b, date: 2026-11-01.  3 options have been added: "Hide the button for which the value is set to one" ("000000000"); "Hide the query string used to generate the table" (false); "Hide custom row highlighting" (false). The add-on supports 12 languages.
 
 - 4.0.2b, date: 2026-10-29. "Card" => "Card Type"; "Note" => "Note Type". Fixed an issue with the "Card Type" field when using a "Cloze" note type.
